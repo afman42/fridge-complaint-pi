@@ -6,7 +6,7 @@
 
 Your fridge finally files a complaint. One line, written to `/output/entry.txt` by a stdlib-only Python 3.13 script.
 
-> I've watched him open my door eleven times today hoping new food would appear. I don't do magic. I do half an onion and a dream.
+> He opened my door eleven times today, squinting at the same shelf like it owed him dinner. I don't do magic. I do half an onion and a dream.
 
 ## Run it
 
